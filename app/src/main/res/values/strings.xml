@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ملاعب لايف</string>
+
+    <!-- Navigation -->
+    <string name="nav_channels">القنوات</string>
+    <string name="nav_favorites">المفضلة</string>
+    <string name="nav_portal">الموقع</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- Home / Channels Screen -->
+    <string name="hero_badge">بث مباشر 24/7</string>
+    <string name="hero_title">ملاعب لايف</string>
+    <string name="hero_subtitle">بوابتك الشخصية المنظمة للقنوات الرياضية المباشرة</string>
+    <string name="action_refresh">تحديث القنوات</string>
+    <string name="action_open_portal">تصفح الموقع</string>
+    <string name="action_retry">إعادة المحاولة</string>
+    <string name="action_extract_from_portal">استخراج القنوات من الصفحة</string>
+    <string name="action_add_channel">إضافة قناة يدوياً</string>
+    <string name="search_placeholder">ابحث عن قناة (مثل: beIN, Sky, ESPN)…</string>
+    <string name="recent_section_title">شوهد مؤخراً</string>
+    <string name="all_channels_title">كل القنوات</string>
+    <string name="channels_count_format">%1$d قناة متاحة</string>
+    <string name="last_sync_format">آخر تحديث: %1$s</string>
+    <string name="sync_never">لم يتم التحديث بعد</string>
+    <string name="syncing_channels">جارٍ جلب القنوات من الموقع…</string>
+    <string name="cached_notice">يتم عرض القائمة المحفوظة محلياً</string>
+    <string name="empty_channels_title">جاهز لجلب القنوات المباشرة</string>
+    <string name="empty_channels_desc">اضغط على تحديث القنوات لجلب القائمة مباشرة من الموقع، أو افتح تبويب الموقع وتجاوز التحقق ثم استخرج القنوات بضغطة واحدة.</string>
+    <string name="empty_search_title">لا توجد نتائج مطابقة</string>
+    <string name="empty_search_desc">جرّب البحث باسم شبكة أخرى أو تغيير التصنيف المحدد.</string>
+    <string name="error_fetch_title">تعذّر الجلب المباشر من الموقع</string>
+    <string name="error_fetch_hint">قد يستخدم الموقع حماية ضد الطلبات الآلية (Cloudflare) أو تحميلاً عبر JavaScript. يمكنك فتح تبويب الموقع لتجاوز التحقق واستخراج القنوات تلقائياً.</string>
+    <string name="extract_success_format">تم استخراج وحفظ %1$d قناة بنجاح</string>
+    <string name="extract_empty">لم يتم العثور على روابط قنوات في هذه الصفحة الحالية</string>
+
+    <!-- Categories -->
+    <string name="cat_all">الكل</string>
+    <string name="cat_bein">beIN</string>
+    <string name="cat_sky">Sky Sports</string>
+    <string name="cat_tnt">TNT / BT</string>
+    <string name="cat_espn">ESPN</string>
+    <string name="cat_fox">Fox Sports</string>
+    <string name="cat_dazn">DAZN</string>
+    <string name="cat_arab">رياضية عربية</string>
+    <string name="cat_us_leagues">دوريات أمريكية</string>
+    <string name="cat_other">متنوعة</string>
+
+    <!-- Favorites Screen -->
+    <string name="favorites_title">القنوات المفضلة</string>
+    <string name="favorites_subtitle">وصول سريع لقنواتك الرياضية المفضلة</string>
+    <string name="favorites_empty_title">لا توجد قنوات مفضلة بعد</string>
+    <string name="favorites_empty_desc">اضغط على أيقونة النجمة بجانب أي قناة لإضافتها إلى قائمتك السريعة.</string>
+    <string name="cd_toggle_favorite">إضافة أو إزالة من المفضلة</string>
+    <string name="cd_play_channel">تشغيل القناة</string>
+    <string name="cd_delete_channel">حذف القناة المخصصة</string>
+    <string name="clear_history">مسح السجل</string>
+
+    <!-- Player Screen -->
+    <string name="player_live_badge">مباشر</string>
+    <string name="player_shield_active">الحماية مفعّلة</string>
+    <string name="player_shield_blocked_format">تم حظر %1$d نافذة/تحويل</string>
+    <string name="player_loading">جارٍ تحميل البث…</string>
+    <string name="player_reload">إعادة تحميل</string>
+    <string name="player_fullscreen">ملء الشاشة</string>
+    <string name="player_exit_fullscreen">إنهاء ملء الشاشة</string>
+    <string name="player_rotate">تدوير الشاشة</string>
+    <string name="player_pip">صورة داخل صورة</string>
+    <string name="player_open_external">فتح في المتصفح</string>
+    <string name="player_switch_channel">تبديل القناة</string>
+    <string name="player_back">رجوع</string>
+    <string name="player_blocked_toast">تم حظر تحويل أو نافذة منبثقة غير مرغوبة</string>
+    <string name="player_error_title">تعذّر تشغيل صفحة البث</string>
+    <string name="player_error_desc">تأكد من اتصالك بالإنترنت أو جرّب إعادة التحميل أو الفتح في المتصفح الخارجي.</string>
+    <string name="player_server_hint">إذا ظهرت طبقة تغطي المشغّل أو تعذّر التشغيل، اضغط إعادة التحميل أو عطّل الحماية الصارمة مؤقتاً من الإعدادات.</string>
+    <string name="tv_remote_hint">CH+ / CH- لتبديل القناة · القائمة لفتح الدليل</string>
+
+    <!-- Portal Browser Screen -->
+    <string name="portal_title">تصفح الموقع الأصلي</string>
+    <string name="portal_extract_btn">استخراج القنوات</string>
+    <string name="portal_home">الصفحة الرئيسية للقنوات</string>
+    <string name="portal_tip">تصفّح القائمة مباشرةً، وإذا ظهرت قنوات جديدة اضغط «استخراج القنوات» لإضافتها لدليلك المنظم.</string>
+
+    <!-- Add Custom Channel Dialog -->
+    <string name="add_channel_title">إضافة قناة مخصصة</string>
+    <string name="channel_name_label">اسم القناة</string>
+    <string name="channel_name_hint">مثال: beIN Sports 1 HD</string>
+    <string name="channel_url_label">رابط القناة أو البث</string>
+    <string name="channel_url_hint">https://…</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="invalid_url_error">يرجى إدخال رابط يبدأ بـ https:// أو http://</string>
+    <string name="invalid_name_error">يرجى إدخال اسم للقناة</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_source_section">مصدر القنوات</string>
+    <string name="settings_portal_url_label">رابط صفحة القنوات (24/7)</string>
+    <string name="settings_portal_url_desc">يمكنك تغيير الرابط إذا انتقل الموقع إلى نطاق بديل (Mirror).</string>
+    <string name="settings_reset_url">استعادة الرابط الافتراضي</string>
+    <string name="settings_save_url">حفظ الرابط</string>
+    <string name="settings_url_saved">تم حفظ رابط المصدر بنجاح</string>
+
+    <string name="settings_player_section">إعدادات المشاهدة والحماية</string>
+    <string name="settings_popup_shield_title">حظر النوافذ المنبثقة والتحويلات</string>
+    <string name="settings_popup_shield_desc">يمنع فتح التبويبات الدعائية والنوافذ الخارجية أثناء مشاهدة البث.</string>
+    <string name="settings_strict_mode_title">تقييد النطاق الصارم</string>
+    <string name="settings_strict_mode_desc">يسمح فقط بالروابط التابعة لنطاق الموقع ومشغلات الفيديو المضمنة (فعّله إذا كثرت التحويلات).</string>
+    <string name="settings_auto_landscape_title">الوضع الأفقي التلقائي</string>
+    <string name="settings_auto_landscape_desc">يدوّر الشاشة أفقياً عند تفعيل ملء الشاشة للفيديو.</string>
+    <string name="settings_keep_screen_on_title">إبقاء الشاشة مضاءة</string>
+    <string name="settings_keep_screen_on_desc">يمنع انطفاء الشاشة أثناء متابعة المباراة.</string>
+
+    <string name="settings_appearance_section">المظهر والبيانات</string>
+    <string name="settings_theme_dark">ليلي (الملعب)</string>
+    <string name="settings_theme_light">نهاري</string>
+    <string name="settings_theme_system">النظام</string>
+    <string name="settings_clear_cache">مسح ذاكرة القنوات المؤقتة</string>
+    <string name="settings_clear_history">مسح سجل المشاهدة</string>
+    <string name="settings_cache_cleared">تم مسح البيانات المؤقتة</string>
+    <string name="settings_history_cleared">تم مسح سجل المشاهدة</string>
+
+    <string name="settings_about_section">حول التطبيق</string>
+    <string name="settings_about_text">تطبيق شخصي لتنظيم وتسهيل مشاهدة القنوات الرياضية من الرابط الذي تحدده، مع تخزين محلي كامل للمفضلة والسجل وبدون أي إعلانات أو تتبع.</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "ملاعب لايف",
+  "description": "تطبيق شخصي أنيق لتنظيم ومشاهدة القنوات الرياضية على مدار الساعة مع حماية ضد النوافذ المنبثقة ومفضلة محلية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
